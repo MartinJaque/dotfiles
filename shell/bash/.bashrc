@@ -173,6 +173,8 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 
+export BUILD_SIM=true
+
 setxkbmap latam
 
 # Zoxide init
