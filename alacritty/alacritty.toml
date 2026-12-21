@@ -14,7 +14,7 @@ general.import = [
 
 [font]
     normal = { family="Iosevka Nerd Font Mono", style="Regular" }
-    size = 13
+    size = 17
 
 
 [selection]
